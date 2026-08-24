@@ -1,2 +1,2 @@
-This is from bug Branch \n
+This is from bug Branch
 This is updated bug branch
